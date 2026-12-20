@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Performance Analysis
 
 A beginner-friendly Python data analysis project that explores how study time
@@ -59,3 +60,7 @@ python analysis.py
 ## Tools
 
 Python, pandas, NumPy and Matplotlib
+=======
+# student-performance-analysis
+Python analysis of how study time and attendance affect student exam scores.
+>>>>>>> origin/main
